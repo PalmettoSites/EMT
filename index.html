@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="EMT Prep">
+<title>EMT Prep</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand" onclick="App.go('home')">
+    <span class="brand-badge">✚</span>
+    <span class="brand-name">EMT&nbsp;Prep</span>
+  </div>
+  <div id="top-right"></div>
+</header>
+
+<main id="view"></main>
+
+<nav id="bottomnav">
+  <button data-view="home"><span class="ic">⌂</span>Home</button>
+  <button data-view="study"><span class="ic">✎</span>Study</button>
+  <button data-view="cards"><span class="ic">▤</span>Cards</button>
+  <button data-view="notes"><span class="ic">≡</span>Notes</button>
+  <button data-view="progress"><span class="ic">▲</span>Progress</button>
+</nav>
+
+<script src="data/chapters.js"></script>
+<script src="data/notes1.js"></script>
+<script src="data/notes2.js"></script>
+<script src="data/notes3.js"></script>
+<script src="data/notes4.js"></script>
+<script src="data/questions1.js"></script>
+<script src="data/questions2.js"></script>
+<script src="data/questions3.js"></script>
+<script src="data/questions4.js"></script>
+<script src="data/questions5.js"></script>
+<script src="data/questions6.js"></script>
+<script src="data/questions7.js"></script>
+<script src="data/cards1.js"></script>
+<script src="data/cards2.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/app.js"></script>
+<script>
+// PWA service worker — only when served over http(s); file:// double-click still works fine without it
+if ("serviceWorker" in navigator && location.protocol.indexOf("http") === 0) {
+  navigator.serviceWorker.register("sw.js").catch(function () {});
+}
+</script>
+</body>
+</html>
